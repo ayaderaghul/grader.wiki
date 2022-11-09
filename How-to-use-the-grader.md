@@ -1,0 +1,9 @@
+- scan/take photos of all answer sheets
+- put the photos in a folder
+- list the names of all files in a `.txt` (`ls > files.txt`, open `files.txt` to delete the row `files.txt`)
+- run `python inputfolder` to score the answer sheets, store output files in an output folder
+- the scoring algorithm is as follows: look for the corners (using `opencv` library in python), unwarp the image, calculate the distance to identify each area of interest, calculate the pixel to distinguish the chosen element. plot back those identified element.
+- the output file has the correct answers, the student answers, and the grade
+- check the output files
+- get the list of failed to grade sheets
+- usually due to missing studentID or testID, in that case enter those manually
